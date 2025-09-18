@@ -1,0 +1,82 @@
+{% block content %}
+
+<style>
+.tble{
+	padding:30px;
+
+}
+.tble1{
+	padding:10px;
+
+</style>
+<style>}
+.main{
+	width:100%;
+	color:purple;
+	box-shadow:-2px 1px 20px;
+}
+
+</style>
+<form method="post" action="\">
+{% csrf_token %}
+</form>
+<center>
+<form method="post" action="/">
+ 
+<a href="/" style="text-decoration:none"><b  style="font-size:40px; text-shadow:1px 1px 3px; " >Dignosis Report</b></a></br></br>
+</form>
+<form>
+<div class="main">
+<div class="tble">
+<table >
+<tr>
+ 
+<b><td class="tble">GENDER</td>
+<td class="tble">AGE</td>
+<td class="tble">EDUC</td>
+<td class="tble">SES</td>
+<td class="tble">MMSE</td>
+<td class="tble">CDR</td>
+<td  class="tble">eTIV</td>
+<td class="tble">nWBV</td>
+<td class="tble">ASF</td>
+</tr>
+<tr>
+<td class="tble">{{gender}}</td>
+
+<td class="tble">{{age}}</td>
+<td class="tble">{{educ}}</td>
+
+<td class="tble">{{ses}}</td>
+
+<td class="tble">{{mmsc}}</td>
+
+<td class="tble">{{cdr}}</td>
+
+<td class="tble">{{etiv}}</td>
+
+<td class="tble">{{nwbv}}</td>
+
+<td  class="tble">{{asf}}</td>
+</tr>
+</table>
+
+</div>
+</div>
+</form>
+
+</center>	
+<u><a style="font-size:20px;margin-left:20px">Dignosis</a></u></br></br>
+</br>
+
+<table>
+	<tr>
+		<td class="tble1">
+			<b>Impression:</b>
+		</td>
+
+		<td class="tble1">
+			{{des}}
+		</td>
+</table>
+{% endblock %}

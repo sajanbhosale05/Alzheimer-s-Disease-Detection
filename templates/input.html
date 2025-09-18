@@ -1,0 +1,51 @@
+
+<form method="post" action="pro">
+{% csrf_token %}
+<style>
+
+input{
+	padding:10px;
+	margin-top:30px;
+}
+.main{
+width:500px;
+box-shadow:-2px 2px 30px;
+color:skyblue;
+height:auto;
+border-radius:10px;
+}
+.label{
+	float:left;
+
+}
+.intextfielsd{
+	width:50%;
+	border:none;
+	border-bottom:1px solid;
+}
+.btn{
+	width:40%;
+	box-shadow:-1px 1px 10px;
+}
+
+</style>
+<center>
+<b style="font-size:60px; text-shadow:1px 1px 3px">Alzheimer's Disease Detection </b></br></br></br>
+
+<div class="main">
+<div class="textfield">
+<input type="number" class="intextfielsd" placeholder="M/F:[M:0,F:1]" name="gender" /></br>
+<input type="text" class="intextfielsd" placeholder="Age" name="age"  /></br>
+<input type="text" class="intextfielsd" placeholder="EDUC" name="educ" /></br>
+<input type="text" class="intextfielsd" placeholder="SES" name="ses"  /></br>
+<input type="text" class="intextfielsd" placeholder="MMSE" name="mmse"  /></br>
+<input type="text" class="intextfielsd" placeholder="CDR" name="cdr"  /></br>
+<input type="text" class="intextfielsd" placeholder="eTIV" name="etiv" /></br>
+<input type="text" class="intextfielsd" placeholder="nWBV" name="nwbv"  /></br>
+<input type="text" class="intextfielsd" placeholder="ASF" name="asf"  /></br></br>
+<input type ="submit" class="btn"></br></br>
+</div>
+</div>
+</center>
+
+</form>
